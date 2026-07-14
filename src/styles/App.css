@@ -1,0 +1,132 @@
+/* =========================================================
+   App.css - global styles, color palette, hero, layout
+   ========================================================= */
+
+:root {
+  /* Green color palette */
+  --color-primary: #2e7d32;      /* deep forest green */
+  --color-primary-dark: #1b5e20;
+  --color-primary-light: #81c784;
+  --color-accent: #a5d6a7;
+  --color-background: #f4faf4;   /* soft green-white */
+  --color-surface: #ffffff;
+  --color-text: #1c2b1e;
+  --color-text-light: #4f6352;
+  --shadow-soft: 0 4px 20px rgba(46, 125, 50, 0.12);
+  --radius: 14px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth; /* smooth scrolling for nav links */
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.app {
+  width: 100%;
+}
+
+h1, h2, h3 {
+  color: var(--color-primary-dark);
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* ---------- HERO SECTION ---------- */
+
+.hero {
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary) 60%, var(--color-primary-light));
+  overflow: hidden;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  color: #ffffff;
+}
+
+.hero-content h1 {
+  color: #ffffff;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #e8f5e9;
+}
+
+.hero-btn {
+  background-color: #ffffff;
+  color: var(--color-primary-dark);
+  border: none;
+  padding: 0.9rem 2rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------- FOOTER ---------- */
+
+.footer {
+  background-color: var(--color-primary-dark);
+  color: #e8f5e9;
+  text-align: center;
+  padding: 2.5rem 1rem;
+  margin-top: 2rem;
+}
+
+.footer-sub {
+  font-size: 0.85rem;
+  color: var(--color-accent);
+  margin-top: 0.4rem;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.1rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+}
